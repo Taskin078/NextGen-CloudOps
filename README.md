@@ -1,4 +1,4 @@
-
+![NextZen CloudOps Banner](NextZen%20CloudOps%20Tech%20Banner.png)
 # ☁️ NextZen-CloudOps
 
 \<h3 align="center">🚀 BUILD • DEPLOY • AUTOMATE\</h3>
