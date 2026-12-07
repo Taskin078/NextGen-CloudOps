@@ -94,11 +94,3 @@ I believe in:
 More hands-on labs, projects, screenshots, and documentation will be added as I progress.
 
 ---
-
-\<p align="center">
-&#x20; \<b>☁️ NextZen-CloudOps\</b>
-&#x20; \<br/>
-&#x20; \<i>Turning Cloud Knowledge into Practical Skills.\</i>
-&#x20; \<br/>\<br/>
-&#x20; ⭐ If you find this repository useful, feel free to explore it!
-\</p>
