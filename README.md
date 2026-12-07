@@ -1,14 +1,5 @@
 ![NextZen CloudOps Banner](NextZen%20CloudOps%20Tech%20Banner.png)
 # ☁️ NextZen-CloudOps
-
-\<h3 align="center">🚀 BUILD • DEPLOY • AUTOMATE\</h3>
-
-\<h3 align="center">From Cloud Learning to Real-World Cloud Engineering\</h3>
-
-\<p align="center">   \<b>Welcome to NextZen-CloudOps!\</b>   \<br/>   Exploring AWS Cloud, Infrastructure, Networking, Security & DevOps. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/AWS-Cloud%20Computing-orange?logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Cloud%20Computing-orange?logo=amazonaws\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Linux-Administration-black?logo=linux&logoColor=white](https://img.shields.io/badge/Linux-Administration-black?logo=linux\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git-GitHub-red?logo=github&logoColor=white](https://img.shields.io/badge/Git-GitHub-red?logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Docker-Containers-blue?logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containers-blue?logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Terraform-IaC-purple?logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-IaC-purple?logo=terraform\&logoColor=white)"/> \</p>
-
 ---
 
 ## 🌐 About This Repository
