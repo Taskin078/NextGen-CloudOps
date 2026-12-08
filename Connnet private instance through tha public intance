@@ -1,7 +1,5 @@
 # ☁️ AWS VPC – Public and Private Subnet Architecture
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AWS-Cloud%20Computing-orange?style=for-the-badge&logo=amazonaws](https://img.shields.io/badge/AWS-Cloud%20Computing-orange?style=for-the-badge\&logo=amazonaws)">   \<img src="[https://img.shields.io/badge/EC2-Virtual%20Servers-blue?style=for-the-badge&logo=amazonec2](https://img.shields.io/badge/EC2-Virtual%20Servers-blue?style=for-the-badge\&logo=amazonec2)">   \<img src="[https://img.shields.io/badge/VPC-Networking-purple?style=for-the-badge](https://img.shields.io/badge/VPC-Networking-purple?style=for-the-badge)">   \<img src="[https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge](https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge)"> \</p>
-
 ## 📌 1. Project Overview
 
 In this hands-on project, I created a custom Amazon VPC with one Public Subnet and one Private Subnet.
@@ -111,25 +109,32 @@ Configured the required inbound traffic rules for instance access and website co
 - Selected Amazon Linux.
 - Selected the same custom VPC.
 - Selected the Private Subnet.
+- create keypair .poe file
 - Disabled Public IP assignment.
 - Attached the required Security Group.
 - Successfully launched the Private EC2 instance.
 
 ## 🔗 6. EC2 Connectivity Testing
 
-This was an important practical part of my project.
+ connect the instance throuh the putty
+ 
 
 **🌐 First: Public EC2 Instance**
 
 - First, I launched the Public EC2 instance.
 - Connected to it using SSH.
 - Checked its internet connectivity.
+ ping 8.8.8.8.
 - Verified that the Public EC2 instance could access the internet.
 
 **🔒 Second: Private EC2 Instance**
 
 - After testing the Public EC2 instance, I connected to the Private EC2 instance from the Public EC2 instance.
+in the privat
+- used vim editor
 - Used SSH for private instance access.
+-used chmod 4000 file name 
+
 - Verified connectivity between both EC2 instances.
 
 **✅ Final Result:**
