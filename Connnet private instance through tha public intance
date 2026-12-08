@@ -1,0 +1,179 @@
+# ☁️ AWS VPC – Public and Private Subnet Architecture
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/AWS-Cloud%20Computing-orange?style=for-the-badge&logo=amazonaws](https://img.shields.io/badge/AWS-Cloud%20Computing-orange?style=for-the-badge\&logo=amazonaws)">   \<img src="[https://img.shields.io/badge/EC2-Virtual%20Servers-blue?style=for-the-badge&logo=amazonec2](https://img.shields.io/badge/EC2-Virtual%20Servers-blue?style=for-the-badge\&logo=amazonec2)">   \<img src="[https://img.shields.io/badge/VPC-Networking-purple?style=for-the-badge](https://img.shields.io/badge/VPC-Networking-purple?style=for-the-badge)">   \<img src="[https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge](https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge)"> \</p>
+
+## 📌 1. Project Overview
+
+In this hands-on project, I created a custom Amazon VPC with one Public Subnet and one Private Subnet.
+
+I configured the required AWS networking components and launched two EC2 instances:
+
+- 🌐 One Public EC2 Instance
+- 🔒 One Private EC2 Instance
+
+First, I tested internet connectivity on the Public EC2 instance. After that, I connected to the Private EC2 instance through the Public EC2 instance.
+
+**🎯 Project Goal:** To understand how public and private instances communicate inside an AWS VPC.
+
+## 🎯 2. Project Objectives
+
+- Create a custom VPC.
+- Create Public and Private Subnets.
+- Configure Route Tables.
+- Attach an Internet Gateway.
+- Create a NAT Gateway.
+- Configure Security Groups.
+- Launch two EC2 instances.
+- Test public instance internet connectivity.
+- Connect from the Public EC2 instance to the Private EC2 instance.
+
+## 🛠️ 3. AWS Services Used
+
+| AWS Service         | Purpose                                                |
+| ------------------- | ------------------------------------------------------ |
+| ☁️ Amazon VPC       | Creates a virtual private network                      |
+| 🌐 Public Subnet    | Hosts public resources                                 |
+| 🔒 Private Subnet   | Hosts private resources                                |
+| 🛣️ Route Table     | Controls network traffic                               |
+| 🌍 Internet Gateway | Provides internet connectivity                         |
+| 🔁 NAT Gateway      | Provides outbound internet access to private resources |
+| 🛡️ Security Group  | Controls instance-level traffic                        |
+| 💻 EC2              | Provides virtual servers                               |
+| 🔐 SSH              | Secure remote server access                            |
+
+## 🏗️ 4. Project Architecture
+
+The project contains:
+
+- One Custom VPC
+- One Public Subnet
+- One Private Subnet
+- One Internet Gateway
+- One NAT Gateway
+- Two Route Tables
+- Two EC2 Instances
+
+## 🚀 5. Step-by-Step Implementation
+
+### Step 1: Create VPC ☁️
+
+- Open AWS Management Console.
+- Search for VPC.
+- Create a custom VPC.
+- Configure the IPv4 CIDR block.
+
+### Step 2: Create Subnets 🌐
+
+Created two subnets inside the same VPC:
+
+1. AF SUB PUBLIC
+2. BBD PRIVATE
+
+### Step 3: Create Internet Gateway 🌍
+
+- Created an Internet Gateway.
+- Named it IGW-AAA.
+- Attached it to VPC-A.
+
+### Step 4: Configure Public Route Table 🛣️
+
+- Created PUBLIC-RT.
+- Added a route to the Internet Gateway.
+- Associated the Public Subnet with this route table.
+
+### Step 5: Create NAT Gateway 🔁
+
+- Created a NAT Gateway in the Public Subnet.
+- Allocated an Elastic IP.
+- Waited until the NAT Gateway became available.
+
+### Step 6: Configure Private Route Table 🔒
+
+- Created PRIVATE-RT.
+- Associated the Private Subnet.
+- Added a route to the NAT Gateway for outbound internet access.
+
+### Step 7: Configure Security Group 🛡️
+
+Configured the required inbound traffic rules for instance access and website connectivity.
+
+### Step 8: Launch Public EC2 Instance 🌐
+
+- Selected Amazon Linux.
+- Selected the custom VPC.
+- Selected the Public Subnet.
+- Enabled Public IP assignment.
+- Attached the required Security Group.
+- Successfully launched the Public EC2 instance.
+
+### Step 9: Launch Private EC2 Instance 🔐
+
+- Selected Amazon Linux.
+- Selected the same custom VPC.
+- Selected the Private Subnet.
+- Disabled Public IP assignment.
+- Attached the required Security Group.
+- Successfully launched the Private EC2 instance.
+
+## 🔗 6. EC2 Connectivity Testing
+
+This was an important practical part of my project.
+
+**🌐 First: Public EC2 Instance**
+
+- First, I launched the Public EC2 instance.
+- Connected to it using SSH.
+- Checked its internet connectivity.
+- Verified that the Public EC2 instance could access the internet.
+
+**🔒 Second: Private EC2 Instance**
+
+- After testing the Public EC2 instance, I connected to the Private EC2 instance from the Public EC2 instance.
+- Used SSH for private instance access.
+- Verified connectivity between both EC2 instances.
+
+**✅ Final Result:**
+
+- Public EC2 instance was accessible.
+- Public EC2 instance had internet connectivity.
+- Private EC2 instance was accessed through the Public EC2 instance.
+
+## 🔐 7. Important AWS Concepts Learned
+
+- **Public Subnet:** A subnet with a route to an Internet Gateway.
+- **Private Subnet:** A subnet without a direct route to an Internet Gateway.
+- **Internet Gateway:** Connects a VPC to the internet.
+- **NAT Gateway:** Allows private subnet resources to initiate outbound internet connections.
+- **Security Group:** A stateful virtual firewall.
+- **Network ACL:** A stateless subnet-level firewall.
+
+## 📚 8. Skills Gained
+
+- AWS VPC Networking
+- Public and Private Subnets
+- Route Table Configuration
+- Internet Gateway
+- NAT Gateway
+- Security Group Configuration
+- EC2 Instance Deployment
+- SSH Connectivity
+- Basic Network Troubleshooting
+
+## ⚠️ 9. Security Notes
+
+- Never upload private key files to GitHub.
+- Never share AWS access keys or secret keys.
+- Restrict SSH access to trusted sources.
+- Delete unused AWS resources to avoid unnecessary charges.
+
+## 🎓 10. Project Conclusion
+
+Through this hands-on project, I learned how to create and configure a custom AWS VPC with Public and Private Subnets.
+
+I launched two EC2 instances, tested internet connectivity on the Public EC2 instance, and connected to the Private EC2 instance through the Public EC2 instance.
+
+This practical project improved my understanding of AWS networking, EC2 connectivity, route tables, Internet Gateway, NAT Gateway and cloud infrastructure.
+
+---
+
+\<p align="center">   \<b>☁️ BUILD • LEARN • PRACTICE • GROW 🚀\</b>   \<br>   AWS Cloud | Networking | Linux | DevOps \</p>
